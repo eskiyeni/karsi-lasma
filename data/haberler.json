@@ -1,0 +1,38 @@
+{
+    "1": {
+        "title": "29 Ekim",
+        "subtitle": "29 Ekim Cumhuriyet Bayramınız Kutlu Olsun!",
+        "content": "Cumhuriyemizin kuruluşunun 102. yılı kutlu olsun! Başta bu özel günü bize armağan eden Ulu Önder Mustafa Kemal Atatürk'ü ve silah arkadaşlarını rahmetle anıyoruz. Bu özel günde emeği geçen tüm öğretmen ve öğrenci arkadaşlarıma en içten dileklerimi iletiyorum.",
+        "alıntı": "\"Ey yükselen yeni nesil! İstikbal sizindir. Cumhuriyeti biz kurduk, onu devam ettirecek sizlersiniz.\"",
+        "alıntı_sahibi": "- M. Kemal ATATÜRK",
+        "url": "/static/resimler/haberler/haber-1.png",
+        "alt": "Haber Resmi 1"
+    },
+    "2": {
+        "title": "10 Kasım",
+        "subtitle": "Bu 10 Kasım'da da Atamızı Rahmetle Anıyoruz",
+        "content": "Cumhuriyetimizin kurucusu Ulu Önder Mustafa Kemal Atatürk'ün aramızdan ayrılışının 87. yılında da Atamızı ve silah arkadaşlarını saygı ve rahmetle anıyoruz.",
+        "alıntı": "\"Benim naciz vücudum elbet bir gün toprak olacaktır ancak; Türkiye Cumhuriyeti ilelebet payidar kalacaktır.\"",
+        "alıntı_sahibi": "- M. Kemal ATATÜRK",
+        "url": "/static/resimler/haberler/haber-2.png",
+        "alt": "Haber Resmi 2"
+    },
+    "3": {
+        "title": "2. Sayı Yakında",
+        "subtitle": "Karşı-Laşma 2. Sayısı ile Yakında Sizlerle!",
+        "content": "Geçen sene ilk sayısı yayınlanan dergimiz hız kesmeden ilk günki heyecanı ile devam ediyor! Bilim, sanat, bilişim ve diğer alanlardaki bilgilerin zengin birleşiminden oluşturduğumuz dergimiz öğrencilerimizin en yüksek kaliteli yazıları ile yakında sizlerle!",
+        "alıntı": "\"Bütün ümidim gençliktedir.\"",
+        "alıntı_sahibi": "- M. Kemal ATATÜRK",
+        "url": "/static/resimler/haberler/haber-3.png",
+        "alt":"Haber Resmi 3"  
+    },
+    "4": {
+        "title": "Bayrak Namustur",
+        "subtitle": "#bayraknamustur",
+        "content": "Rüzgarın sustuğu yerde fırtına biziz; bayrağın sustuğu yerde fırtına biziz! Göklerin beyaz ve kızıl süsü, alçakların elinde kirlenemeyecek kadar kutsaldır. O kirli elleri koparmak, vatan borcundan öte namus borcudur.",
+        "alıntı": "\"Bayrak bir milletin bağımsızlık alametidir. Düşmanın da olsa hürmet etmek lazımdır.\"",
+        "alıntı_sahibi": "- M. Kemal ATATÜRK",
+        "url": "/static/resimler/haberler/haber-4.png",
+        "alt":"Haber Resmi 4"
+    }
+}

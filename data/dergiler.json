@@ -1,0 +1,18 @@
+{
+    "1": {
+        "title": "SAYI 1",
+        "aciklama": "İlk sayımız, ilk umudumuz. Oyunlardan müziğe, müzikten uzaya, uzaydan matematik problemlerine kadar hayatın içinden bir sayı!",
+        "resim": "/static/resimler/index/dergi-1.png",
+        "alt": "Dergi Resmi 1",
+        "link_metin": "Buradan Oku!",
+        "link": "/oku/1"
+    },
+    "2": {
+        "title": "SAYI 2",
+        "aciklama": "İkinci sayımız, ikinci heyecanımız. Matematikten kimyaya, kimyadan fiziğe, fizikten müziğe kısaca tüm konular burada!",
+        "resim": "/static/resimler/index/dergi-2.png",
+        "alt": "Dergi Resmi 2",
+        "link_metin": "Çok Yakında!",
+        "link": null
+    }
+}

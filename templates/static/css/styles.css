@@ -1,0 +1,753 @@
+html{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    background-color: #1e1e2f;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+header{
+    background-color: #f5f5f5; 
+    display: flex;
+    padding: 5px 360px;
+    align-items: center;
+    position: relative;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+header > span > a{
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    color: #111; 
+}
+
+.karsi-lasma{
+    display: flex;
+    text-align: center;
+    margin-left: 10px;
+    font-size: 30px;
+}
+
+header > span{
+    display: flex;
+    align-items: center;
+}
+
+.karsilasma-logo{
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    margin-left: auto;
+    margin-right: 20px;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background-color: #111;
+    margin: 3px 0;
+    transition: 0.3s;
+}
+
+nav{
+    margin-left: auto;
+    display: flex;
+    gap: 15px;
+    padding-right: 20px;
+}
+
+.yonlendirme{
+    font-size: 25px;
+    text-decoration: none;
+    color: #111; 
+    padding: 10px 15px;
+    transition: color 0.6s;
+}
+
+.yonlendirme:hover{
+    color: #666; 
+    transform: translateY(-2px);
+}
+
+.ana-sayfa-yonlendirme{
+    font-size: 25px;
+    text-decoration: none;
+    color: #ff4d4d; 
+    padding: 10px 15px;
+    transition: color 0.6s;
+    margin-left: auto;
+}
+
+.ana-sayfa-yonlendirme:hover{
+    color: #990000;
+    transform: translateY(-2px);
+}
+
+.aktif-yonlendirme{
+    font-size: 25px;
+    text-decoration: none;
+    color: #990000;
+    padding: 10px 15px;
+    transition: color 0.6s;
+}
+
+.aktif-yonlendirme:hover{
+    color: #ff4d4d; 
+    transform: translateY(-2px);
+}
+
+.ana-sayfa-main{
+    padding: 20px 0px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.dergi-sayıları{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.dergi-sayısı{
+    display: flex;
+    flex: 1 1 200px;
+    min-width: 360px;
+    max-width: 400px;
+    border: 4px solid #111; 
+    background-color: #242437;
+    border-radius: 10px;
+    flex-direction: column;
+    align-items: center; 
+}
+
+.dergi-sayısı > h1{
+    text-align: center;
+    color: #eeeeee;
+}
+
+.dergi-sayısı > p{
+    text-align: center;
+    padding: 0 15px;
+    color: #f5f5f5;
+}
+
+.dergi-sayısı > img{
+    width: 300px;
+    height: auto;
+}
+
+.dergi-sayısı > h2{
+    text-align: center;
+    color: #ff4d4d;
+}
+
+.dergi-sayısı > h2 > a{
+    text-decoration: none;
+    color: #ff4d4d;
+    display: block;
+    transition: 0.3s;
+}
+
+.dergi-sayısı > h2 > a:hover{
+    transform: translateY(-7px);
+}
+
+.kategoriler{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 150px;
+}
+
+.kategoriler > h1,
+.kategoriler > h2{
+    color: #eeeeee; 
+}
+
+.kategoriler > ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 5px auto;
+    justify-content: flex-start;
+}
+
+.kategoriler > ul > li{
+    display: flex;
+    flex: 1 1 170px;
+    max-width: 170px;
+    border: 4px solid #990000; 
+    background-color: #ff4d4d;
+    border-radius: 10px;
+    flex-direction: column;
+    align-items: center; 
+}
+
+.kategoriler > ul > li > a{
+    text-decoration: none;
+    color: #111;
+    font-size: 28px
+}
+
+.haberler-main-class{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    padding: 20px;
+    align-items: stretch;
+}
+
+.haber-kutusu{
+    display: flex;
+    flex: 5 5 20px;
+    padding: 20px 10px;
+    max-width: 380px;
+    border: 4px solid #990000;
+    background-color: #ff4d4d;
+    border-radius: 10px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.haber-kutusu > h1,
+.haber-kutusu > h2,
+.haber-kutusu > p{
+    color: #eeeeee; 
+}
+
+.alıntı{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-left: 5px solid #990000; 
+    min-height: 100px;
+    background-color: #ffb3b3; 
+}
+
+.alıntı > .sol{
+    margin-bottom: auto;
+    margin-left: 10px;
+    text-align: left;
+}
+
+.alıntı > .sag{
+    text-align: right;
+    margin-top: auto;
+}
+
+.haber-kutusu >img{
+    padding: 20px;
+    width: 380px;
+    height: 290px;
+    margin-top: auto;
+}
+
+.biz-kimiz-main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 500px;
+}
+
+.biz-kimiz-main > h1,
+.biz-kimiz-main > div > h2,
+.biz-kimiz-main > div > p{
+    color: #eeeeee; 
+}
+
+.biz-kimiz-main > div > a{
+    text-decoration: none;
+    font-size: 40px;
+    color: #ffb3b3;
+    transition: 0.3s;
+}
+
+.biz-kimiz-main > div > a:hover{
+    color: #cc8f8f;
+}
+
+.iletisim-main-class{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 10px;
+}
+
+.iletisim-main-class > h1,
+.iletisim-main-class > h2{
+    color: #eeeeee; 
+}
+
+.iletisim-kutuları{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 30px;
+    gap: 30px;
+}
+
+.iletisim-kutu{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 4px solid #990000;
+    background-color: #ff4d4d;
+    border-radius: 10px;
+    min-width: 300px;
+    padding: 10px 30px;
+}
+
+.iletisim-kutu > a{
+    text-decoration: none;
+    transition: 0.3s;
+    color: inherit;
+}
+
+.iletisim-kutu > a:hover{
+    color: #ff0000;
+    transform: translateY(-7px);
+}
+
+.iletisim-kutu > a > p{
+    font-size: 25px;
+}
+
+.kategoriler-main-class{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.kategoriler-main-class > h1{
+    color: #eeeeee; 
+}
+
+.kategoriler-dergi-sayısı > h2{
+    color: #eeeeee; 
+}
+
+.kategoriler-dergi-sayısı ul li::marker {
+    color: #990000; 
+}
+
+.kategoriler-dergi-sayısı > ul > li > a{
+    color: #eeeeee; 
+    text-decoration: none;
+    margin-right: 17px; 
+    transition: 0.3s;
+}
+
+.kategoriler-dergi-sayısı > ul > li > a:hover{
+    color: #ff4d4d; 
+}
+
+.ekibimiz-main-class{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    padding: 10px;
+}
+
+.ekip-kutu{
+    display: flex;
+    flex-direction: column;
+    border: 4px solid #990000; 
+    width: 360px;
+    border-radius: 10px;
+}
+
+.ekip-kutu > h1{
+    text-align: center;
+    font-size: 27px;
+    color: #ff4d4d;
+}
+
+.sorumlu{
+    font-size: 20px;
+    color: #990000; 
+}
+
+.ekip-kutu > ul > li > a{
+    text-decoration: none;
+    color: #ff4d4d; 
+}
+
+.ekip-kutu ul li::marker {
+    color: #990000; 
+}
+
+.ekip-uyeleri-main-class{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.profil{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.profil > img{
+    width: 220px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.profil > div{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-top: 20px;
+}
+
+.profil > div > h2,
+.profil > div > h3{
+    color: #eeeeee; 
+    margin-top: -10px;
+}
+
+.profil-yazısı{
+    font-size: 20px;
+    text-align: left;
+    border-left: 5px solid #990000; 
+    background-color: #ffb3b3;
+    padding-left: 4px;
+    display: block;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+footer {
+    margin-top: auto;
+    background-color: #1e1e1e;
+    color: #eeeeee;
+    padding: 40px 10%;
+    font-family: sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.footer-left {
+    flex: 2; 
+}
+
+.footer-left p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+.footer-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-left: 40px;
+    border-left: 1px solid #444;
+}
+
+.footer-social {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-social a {
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}
+
+.footer-social img {
+    width: 35px;
+    height: 35px;
+    display: block;
+    margin: 0 auto 5px;
+}
+
+.footer-logos {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-logos img {
+    height: 128px; 
+    object-fit: contain;
+    padding: 2px;
+    border-radius: 4px;
+}
+
+.light-header {
+    background-color: #f5f5f5; 
+    display: flex;
+    padding: 5px 360px;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    justify-content: space-between;
+    gap: 5px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+    z-index: 1000;
+}
+
+.light-header.hide {
+    transform: translateY(-100%);
+}
+
+.light-header > span {
+    display: flex;
+    align-items: center;
+}
+
+.light-header > span > a {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    color: #111; 
+    transition: color 0.3s;
+}
+
+.light-header > span > a:hover {
+    color: #ff4d4d;
+}
+
+.light-header .karsilasma-logo {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+.light-header .karsi-lasma {
+    font-size: 30px;
+    margin: 0;
+    color: #111; 
+}
+
+.light-header > span:nth-child(2) > a > h2 {
+    font-size: 28px;
+    margin: 0;
+    color: #111; 
+    transition: color 0.3s;
+}
+
+.light-header > span:nth-child(2) > a:hover > h2 {
+    color: #ff4d4d; 
+}
+
+.oku-main-class {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 0;
+}
+
+.sayfa-grubu {
+    display: flex;
+    flex-direction: row;
+    width: 90%;
+    margin-bottom: 60px;
+    background-color: #f5f5f5;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    padding: 15px;
+    gap: 0;
+}
+
+.tek-sayfa {
+    width: 100%;
+    flex: 1;
+}
+
+.çift-sayfa {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+}
+
+.tek-sayfa > span,
+.çift-sayfa > span {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+}
+
+.tek-sayfa > span > img,
+.çift-sayfa > span > img {
+    width: 100%;
+    height: auto;
+    margin-top: auto;
+    display: block;
+    border: none;
+    outline: none;
+}
+
+audio, h4 {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media (max-width: 768px){
+    header{
+        padding: 5px;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+    
+    nav{
+        display: none;
+        flex-direction: column;
+        background: #f5f5f5;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 200px;
+        padding: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        gap: 0;
+    }
+    
+    nav.active {
+        display: flex;
+    }
+    
+    .yonlendirme{
+        padding: 12px 15px;
+        border-bottom: 1px solid #ddd;
+    }
+    
+    .yonlendirme:last-child{
+        border-bottom: none;
+    }
+
+    .kategoriler{
+        padding: 10px 2px;
+    }
+
+    .biz-kimiz-main{
+        padding: 30px 20px;
+    }
+
+    footer {
+        padding: 30px 20px;
+    }
+
+    .footer-container {
+        flex-direction: column; 
+        gap: 30px;
+    }
+
+    .footer-left {
+        text-align: center; 
+    }
+
+    .footer-right {
+        padding-left: 0;
+        border-left: none; 
+        border-top: 1px solid #444; 
+        padding-top: 30px;
+        align-items: center; 
+        width: 100%;
+    }
+
+    .footer-social {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .footer-logos {
+        justify-content: center; 
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .footer-logos img {
+        height: 50px;
+    }
+
+    .light-header {
+        padding: 5px 15px;
+    }
+
+    .light-header .karsilasma-logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .light-header .karsi-lasma {
+        font-size: 20px;
+    }
+
+    .light-header > span:nth-child(2) > a > h2 {
+        font-size: 18px;
+    }
+
+    .sayfa-grubu {
+        width: 95%;
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .tek-sayfa,
+    .çift-sayfa {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .tek-sayfa:last-child,
+    .çift-sayfa:last-child {
+        margin-bottom: 0;
+    }
+
+    audio {
+        margin-bottom: 10px;
+    }
+}

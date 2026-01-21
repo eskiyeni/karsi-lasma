@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+{% include "partials/head.html" %}
+<body>
+{% include "partials/light-header.html" %}
+
+<main class="kategoriler-main-class">
+
+    <h1>
+        {{ title }}
+    </h1>
+
+    {% for slug, yazılar in yazılar.items() %}
+
+        <div class="kategoriler-dergi-sayısı">
+            <h2>
+                {{ slug }}. Sayımızdan İçerikler:
+            </h2>
+            <ul>
+                
+                {% for slug, link in yazılar.items() %}
+
+                    <li>
+                        <a href="{{ link }}">
+                            {{ slug }}
+                        </a>
+                    </li>
+
+                {% endfor %}
+
+            </ul>
+        </div>
+
+    {% endfor %}
+
+</main>
+
+{% include "partials/footer.html" %}
+</body>
+</html>

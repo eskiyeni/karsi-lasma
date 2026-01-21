@@ -1,0 +1,38 @@
+<!DOCTYPE html> 
+<html lang="tr">
+{% include "partials/head.html" %}
+<body>
+	 {% include "partials/header.html" %}
+
+    <main class="ana-sayfa-main">
+
+		<div class="dergi-sayıları">
+
+			{% for dergi in dergiler.values() %}
+			
+			<span class="dergi-sayısı">
+					<h1>
+						{{ dergi.title }}
+					</h1>
+					<p>
+						{{ dergi.aciklama }}
+					</p>
+					<img src="{{ dergi.resim }}" alt="{{ dergi.alt }}">
+					<h2 class="buradan-oku">
+						<a href="{{ dergi.link }}" target="_self">
+							{{ dergi.link_metin }}
+						</a>
+					</h2>
+				</span>
+
+			{% endfor %}
+
+		</div>
+
+		{% include "partials/kategoriler.html" %}
+
+    </main>
+
+{% include "partials/footer.html" %}
+</body>
+</html>

@@ -1,0 +1,14 @@
+<div class="kategoriler">
+	<h2>
+		DERGİLERİMİZDEN KONULAR
+	</h2>
+	<ul>
+        {% for slug, kategori in kategoriler.items() %}
+		<li>
+			<a href="/kategoriler/{{ slug }}">
+				{{ kategori.isim }}
+			</a>
+		</li>
+        {% endfor %}
+	</ul>
+</div>

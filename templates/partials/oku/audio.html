@@ -1,0 +1,8 @@
+{% if dergi_no and ses_dosyası %}
+    <audio
+    controls
+    preload="metadata"
+    src="/static/oku/{{ dergi_no }}/seslendirme/{{ seslendirme_no }}/{{ ses_dosyası }}">
+        Tarayıcınız ses dosyalarını desteklemiyor.
+    </audio>
+{% endif %}

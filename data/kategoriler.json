@@ -1,0 +1,206 @@
+{
+  "astronomi": {
+    "isim": "Astronomi",
+    "yazılar": {
+      "1": {
+        "GÖKYÜZÜNDE BİR ARA SICAK": "/oku/1#astronomi-1"
+      }
+    }
+  },
+  "biyoloji": {
+    "isim": "Biyoloji",
+    "yazılar": {
+      "1": {
+        "UZUN YAŞAMANIN SIRRI: TELOMERLER": "/oku/1#biyoloji-1"
+      }
+    }
+  },
+  "edebiyat": {
+    "isim": "Edebiyat",
+    "yazılar": {
+      "1": {
+        "TARİHİN İLK NARSİSTİ: NARCISSUS VE NARSİSTLİK": "/oku/1#edebiyat-1",
+        "HUZURLU BİR KUSUR": "/oku/1#edebiyat-2",
+        "SONUN BAŞLANGICI & UNUTAMAMA SANATI": "/oku/1#edebiyat-3",
+        "DÜŞ İŞLERİ BAKANLIĞI": "/oku/1#edebiyat-4"
+      }
+    }
+  },
+  "ekonomi": {
+    "isim": "Ekonomi",
+    "yazılar": {
+      "1": {
+        "BEYLER SİZ NAKİT VERİN BEN SOĞUK CÜZDAN İLE ÖDEYECEĞİM": "/oku/1#ekonomi-1"
+      }
+    }
+  },
+  "erasmus": {
+    "isim": "Erasmus",
+    "yazılar": {
+      "1": {
+        "ERASMUS+": "/oku/1#erasmus-1"
+      }
+    }
+  },
+  "felsefe": {
+    "isim": "Felsefe",
+    "yazılar": {
+      "1": {
+        "HER ŞEY SENİN GÖRDÜĞÜN KADAR": "/oku/1#felsefe-1"
+      }
+    }
+  },
+  "film-oneri": {
+    "isim": "Film Öneri",
+    "yazılar": {
+      "1": {
+        "KOŞUYOR MUSUN YOKSA GERİ Mİ KALIYORSUN": "/oku/1#film-öneri-1"
+      }
+    }
+  },
+  "fotograf": {
+    "isim": "Fotoğraf",
+    "yazılar": {
+      "1": {
+        "O AN": "/oku/1#fotoğraf-1"
+      }
+    }
+  },
+  "girisimcilik": {
+    "isim": "Girişimcilik",
+    "yazılar": {
+      "1": {
+        "GİRİŞ'İM": "/oku/1#girişimilik-1"
+      }
+    }
+  },
+  "haberler": {
+    "isim": "Haberler",
+    "yazılar": {
+      "1": {
+        "BİLİM VE TEKNOLOJİYLE YAZILAN YENİ BİR HİKAYENİN BAŞLANGICI": "/oku/1#haberler-1"
+      }
+    }
+  },
+  "hikaye": {
+    "isim": "Hikaye",
+    "yazılar": {
+      "1": {
+        "HAYALİMİ ÇALDIĞIM O AN": "/oku/1#hikaye-1"
+      }
+    }
+  },
+  "hitabet": {
+    "isim": "Hitabet",
+    "yazılar": {
+      "1": {
+        "KARŞIT GÖRÜŞLERİN GÜREŞ TUTTUĞU EĞLENCE: MÜNAZARA!": "/oku/1#hitabet-1"
+      }
+    }
+  },
+  "karikatur": {
+    "isim": "Karikatür",
+    "yazılar": {
+      "1": {
+        "KARİKATÜR": "/oku/1#karikatür-1"
+      }
+    }
+  },
+  "kimya": {
+    "isim": "Kimya",
+    "yazılar": {
+      "1": {
+        "SİMYADAN BİLİME: KRİSTALLERİN PARLAYAN DÜNYASI": "/oku/1#kimya-1"
+      }
+    }
+  },
+  "kitap-öneri": {
+    "isim": "Kitap Öneri",
+    "yazılar": {
+      "1": {
+        "VAROLUŞA çeyrek KALA": "/oku/1#kitap-öneri-1"
+      }
+    }
+  },
+  "klasik-oyun": {
+    "isim": "Klasik Oyun",
+    "yazılar": {
+      "1": {
+        "BRİÇ'İN DERİNLİKLERİNE YOLCULUK": "/oku/1#klasik-oyun-1"
+      }
+    }
+  },
+  "matematik": {
+    "isim": "Matematik",
+    "yazılar": {
+      "1": {
+        "RUSSEL PARADOKSU: BASİT BİR ÇELİŞKİ VE DÜŞÜNCENİN SINIRLARI": "/oku/1#matematik-1",
+        "1 MİLYOM DOLAR KAZANMAK İSTER MİSİN?": "/oku/1#matematik-2"
+      }
+    }
+  },
+  "muzik": {
+    "isim": "Müzik",
+    "yazılar": {
+      "1": {
+        "ŞARKICILARIN PORTRESİ": "/oku/1#müzik-1"
+      }
+    }
+  },
+  "okul": {
+    "isim": "Okul",
+    "yazılar": {
+      "1": {
+        "SAHNEDE, SAHADA, HAYATTA": "/oku/1#okul-1"
+      }
+    }
+  },
+  "sanat": {
+    "isim": "Sanat",
+    "yazılar": {
+      "1": {
+        "MODERN SANATIN TEMELİNİ ATAN USTA: PAUL CEZANNE": "/oku/1#sanat-1"
+      }
+    }
+  },
+  "siir": {
+    "isim": "Şiir",
+    "yazılar": {
+      "1": {
+        "ZİNCİRLER İÇİNDE SEVENLERE": "/oku/1#şiir-1"
+      }
+    }
+  },
+  "teknoloji": {
+    "isim": "Teknoloji",
+    "yazılar": {
+      "1": {
+        "YAPAY ZEKA DODGEBAL ÖĞRENİYOR": "/oku/1#teknoloji-1"
+      }
+    }
+  },
+  "tiyatro": {
+    "isim": "Tiyatro",
+    "yazılar": {
+      "1": {
+        "TİYATRO SİZİ OYNAR": "/oku/1#tiyatro-1"
+      }
+    }
+  },
+  "universite": {
+    "isim": "Üniversite",
+    "yazılar": {
+      "1": {
+        "ÖĞRENCİSİNİN GÖZÜNDEN HACETTEPE VE HUKUK": "/oku/1#üniversite-1"
+      }
+    }
+  },
+  "video-oyun": {
+    "isim": "Video Oyun",
+    "yazılar": {
+      "1": {
+        "ELDEN RİNG": "/oku/1#video-oyun-1"
+      }
+    }
+  }
+}

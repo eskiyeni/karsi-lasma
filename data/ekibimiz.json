@@ -1,0 +1,383 @@
+{
+    "görevler": {
+        "yazarlar": {
+            "görev": "Yazarlar",
+            "_sorumlu": "muhammet-rasit-ramazan-durak",
+            "_yardımcı": [
+                "adem-poyraz-muku",
+                "ahmet-derin",
+                "ayse-sema-cura",
+                "buket-kalyon",
+                "ceylin-cennet-koseoglu",
+                "duygu-sena-bayar",
+                "ebrar-naz-boran",
+                "ecem-polat",
+                "ecrin-ertas",
+                "efe-gomceli",
+                "eylul-akinci",
+                "irem-meral",
+                "mert-ozer-ozen",
+                "neriman-olmez",
+                "omer-koc",
+                "ozgur-tahsin-atalay",
+                "pinar-aydin",
+                "safure-hilal-ozdemir",
+                "selen-ergut",
+                "zehra-gulfem-ucar",
+                "zuhre-gosenay"
+            ]
+        },
+        "editörler": {
+            "görev": "Editörler",
+            "_sorumlu": "efe-gomceli",
+            "_yardımcı": [
+                "duygu-sena-bayar",
+                "ebrar-naz-boran",
+                "eylul-basdal",
+                "gulden-oztekin",
+                "melike-sultan-ozdemir",
+                "meryem-nur-oztekin",
+                "muhammet-rasit-ramazan-durak",
+                "nazlican-gozlek",
+                "safure-hilal-ozdemir"
+            ]
+        },
+        "tasarımcı": {
+            "görev": "Tasarımcı",
+            "_sorumlu": "zeynep-ece-bakir",
+            "_yardımcı": [
+                "dilara-karacaoglu",
+                "furkan-ozturk",
+                "irem-meral",
+                "mert-ozer-ozen",
+                "muhammet-rasit-ramazan-durak",
+                "zehra-gulfem-ucar"
+            ]
+        },
+        "çizer": {
+            "görev": "Çizer",
+            "_sorumlu": null,
+            "_yardımcı": [
+                "alihan-poslu",
+                "ali-tek",
+                "dilara-karacaoglu"
+            ]
+        },
+        "seslendirmen": {
+            "görev": "Seslendirmen",
+            "_sorumlu": null,
+            "_yardımcı": [
+                "ismail-kaan-kirazci",
+                "safure-hilal-ozdemir"
+            ]
+        },
+        "sosyal_medya_sorumlusu": {
+            "görev": "Sosyal Medya Sorumlusu",
+            "_sorumlu": "ilker-alp-kutlu",
+            "_yardımcı": [
+                "adem-poyraz-muku",
+                "burak-akbaba",
+                "dilara-karacaoglu",
+                "nizam-inan",
+                "sude-naz-er"
+            ]
+        },
+        "yazılım_sorumlusu": {
+            "görev": "Yazılım Sorumlusu",
+            "_sorumlu": "ahmet-serif-ozkul",
+            "_yardımcı": [
+                "ajda-basak-bocuoglu",
+                "ilker-alp-kutlu"
+            ]
+        }
+    },
+    "members": {
+        "adem-poyraz-muku": {
+            "isim": "Adem Poyraz Muku",
+            "takma_ad": "muku",
+            "görevler": "Yazar & Sosyal Medya",
+            "profil_yazısı": "carpe diem\ninadına yaşamak istediğim için gittim ormana. dibine kadar yaşamak ve iliğini emmek istedim hayatın. bozguna uğramak ve ecelim geldiği zaman hiç bir şey yaşamadığımı görmek istemedim.",
+            "img": true
+        },
+        "ahmet-derin": {
+            "isim": "Ahmet Derin",
+            "takma_ad": null,
+            "görevler": "Yazar",
+            "profil_yazısı": "Herkes mehtaba karşı oturmuş, ben ise tam geleceğe karşıyım.",
+            "img": false
+        },
+        "ahmet-serif-ozkul": {
+            "isim": "Ahmet Şerif Özkul",
+            "takma_ad": "_eskiyeni",
+            "görevler": "Yazılım Sorumlusu",
+            "profil_yazısı": "kid myself, i need my soul for you\n#lowercase",
+            "img": true
+        },
+        "ajda-basak-bocuoglu": {
+            "isim": "Ajda Başak Böcüoğlu",
+            "takma_ad": "towa",
+            "görevler": "Yazılım Sorumlusu",
+            "profil_yazısı": "-metin girin (⁠ ⁠╹⁠▽⁠╹⁠ ⁠)-",
+            "img": false
+        },
+        "ali-tek": {
+            "isim": "Ali Tek",
+            "takma_ad": "Yeezy",
+            "görevler": "Çizer",
+            "profil_yazısı": "\"There Is No Such Thing As Fair or Unfair in Battle. There Is Only Victory.\"\n-Vegeta",
+            "img": true
+        },
+        "alihan-poslu": {
+            "isim": "Alihan Poslu",
+            "takma_ad": "Nemesis",
+            "görevler": "Çizer",
+            "profil_yazısı": "\"Freedom is the right of all sentient beings\"\n-Optimus Prime",
+            "img": true
+        },
+        "ayse-sema-cura": {
+            "isim": "Ayşe Sema Cura",
+            "takma_ad": "İnkisarı hayal",
+            "görevler": "Yazar",
+            "profil_yazısı": "\"Bir amaca bağlanmayan ruh , yolunu kaybeder; çünkü her yerde olmak hiçbir yerde olmamaktır.\"",
+            "img": false
+        },
+        "buket-kalyon": {
+            "isim": "Buket Kalyon",
+            "takma_ad": null,
+            "görevler": "Yazar",
+            "profil_yazısı": "Her şey bir niyetle başlar, iradeyle devam eder ve cesaretle sonuçlanır. İyi niyetle atılan adımlar geri döner, sevgiyle atılan adımlar unutulmaz, cesaretle atılan adımlar iz bırakır. Hayata imzanı bırak!",
+            "img": false
+        },
+        "burak-akbaba": {
+            "isim": "Burak Akbaba",
+            "takma_ad": null,
+            "görevler": "Sosyal Medya",
+            "profil_yazısı": "Dün artık tarih oldu.\nYarın ise bir bilmece.\nAma bugün sana hediyedir.\nBunun değerini bilmek gerekir!",
+            "img": false
+        },
+        "ceylin-boran": {
+            "isim": "Ceylin Boran",
+            "takma_ad": null,
+            "görevler": "Yazar",
+            "profil_yazısı": "Beni görmek demek mutlaka yüzümü görmek değildir. Benim fikirlerimi, benim duygularımı anlıyorsanız ve hissediyorsanız, bu kâfidir.\n- M. Kemal",
+            "img": false
+        },
+        "ceylin-cennet-koseoglu": {
+            "isim": "Ceylin Cennet Köseoğlu",
+            "takma_ad": null,
+            "görevler": "Yazar",
+            "profil_yazısı": "\"Hayat, olmanız gereken kişi haline gelme sürecidir.\"\n-Carl Gustav Jung",
+            "img": true
+        },
+        "dilara-karacaoglu": {
+            "isim": "Dilara Karacaoğlu",
+            "takma_ad": null,
+            "görevler": "Tasarımcı & Çizer & Sosyal Medya",
+            "profil_yazısı": "Ey kahraman Türk kadını, sen yerde sürünmeye değil, omuzlar üzerinde göklere yükselmeye layıksın.\"\n-Mustafa Kemal ATATÜRK",
+            "img": true
+        },
+        "duygu-sena-bayar": {
+            "isim": "Duygu Sena Bayar",
+            "takma_ad": "ds'☆",
+            "görevler": "Yazar & Editör",
+            "profil_yazısı": "2010 yılında Rize'de doğdum. İstanbul/Kartal Yavuz Selim Ortaokulunda okudum. Bugüne kadar münazara,girişimcilik,erasmus, kompozisyon yarışmaları gibi çalışmalarda yer aldım.\nBüyük şarkıcı, sessizliğimizin şarkılarını okuyandır.\n- Halil Cibran",
+            "img": false
+        },
+        "ebrar-naz-boran": {
+            "isim": "Ebrar Naz Boran",
+            "takma_ad": null,
+            "görevler": "Yazar & Editör",
+            "profil_yazısı": "At adımına göre değil, adamına göre yürür.",
+            "img": false
+        },
+        "ecem-polat": {
+            "isim": "Ecem Polat",
+            "takma_ad": null,
+            "görevler": "Yazar",
+            "profil_yazısı": "Beyaz camda görüntüler\nHepsi o kadar dürüst ki...",
+            "img": true
+        },
+        "ecrin-ertas": {
+            "isim": "Ecrin Ertaş",
+            "takma_ad": "Yürüyen Balık",
+            "görevler": "Yazar",
+            "profil_yazısı": "\"Bağımsızlık benim karakterimdir\"\n-Mustafa Kemal Atatürk\n2011 yılında çivril'de doğdum. Ortaokulu Nevişet Kameroğlu ortaokulunda okudum. Bugüne kadar yaptığım bir çalışma yok",
+            "img": false
+        },
+        "efe-gomceli": {
+            "isim": "Efe Gömceli",
+            "takma_ad": "EfeG",
+            "görevler": "Editör & Yazar",
+            "profil_yazısı": "\"Umutsuz durumlar yoktur, umutsuz insanlar vardır. Ben hiçbir zaman umudumu yitirmedim.\"\n-Gazi Mustafa Kemal Atatürk",
+            "img": false
+        },
+        "eylul-akinci": {
+            "isim": "Eylül Akıncı",
+            "takma_ad": null,
+            "görevler": "Yazar",
+            "profil_yazısı": "Never regret anything that made you smile",
+            "img": false
+        },
+        "eylul-basdal": {
+            "isim": "Eylül Başdal",
+            "takma_ad": null,
+            "görevler": "Editör",
+            "profil_yazısı": null,
+            "img": false
+        },
+        "furkan-ozturk": {
+            "isim": "Furkan Öztürk",
+            "takma_ad": "Mark 49",
+            "görevler": "Tasarımcı",
+            "profil_yazısı": "\"Zafer, 'Zafer Benimdir' diyebilenindir\"\n-M. Kemal Atatürk",
+            "img": true
+        },
+        "gulden-oztekin": {
+            "isim": "Gülden Öztekin",
+            "takma_ad": null,
+            "görevler": "Editör",
+            "profil_yazısı": "Ben yazmam; kusarım. Düzen rahatsız olursa ne âlâ.",
+            "img": false
+        },
+        "ilker-alp-kutlu": {
+            "isim": "İlker Alp Kutlu",
+            "takma_ad": "İlker baba",
+            "görevler": "Sosyal Medya & Yazılım",
+            "profil_yazısı": "\"Bir kişinin gerçek yüzü, size gülümsediğinde belli olur.\"\n– Confucius",
+            "img": false
+        },
+        "irem-meral": {
+            "isim": "İrem Meral",
+            "takma_ad": null,
+            "görevler": "Yazar & Tasarımcı",
+            "profil_yazısı": "\"Bana ilerlemenin yolunun ne hızlı ne de kolay olduğu öğretildi\"",
+            "img": false
+        },
+        "ismail-kaan-kirazci": {
+            "isim": "İsmail Kaan Kirazcı",
+            "takma_ad": null,
+            "görevler": "Seslendirmen",
+            "profil_yazısı": "\"Zafer, zafer benimdir diyebilenlenindir.\"\n-Mustafa Kemal Atatürk",
+            "img": false
+        },
+        "melike-sultan-ozdemir": {
+            "isim": "Melike Sultan Özdemir",
+            "takma_ad": null,
+            "görevler": "Editör",
+            "profil_yazısı": null,
+            "img": false
+        },
+        "mert-ozer-ozen": {
+            "isim": "Mert Özer Özen",
+            "takma_ad": null,
+            "görevler": "Yazar & Tasarımcı",
+            "profil_yazısı": "Omnia Mutantur, Nihil Interit.",
+            "img": true
+        },
+        "meryem-nur-oztekin": {
+            "isim": "Meryem Nur Öztekin",
+            "takma_ad": null,
+            "görevler": "Editör",
+            "profil_yazısı": "\"Sanatsız bir toplumun hayat damarlarından biri kopmuş demektir.\"\n-Mustafa Kemal ATATÜRK",
+            "img": false
+        },
+        "muhammet-rasit-ramazan-durak": {
+            "isim": "Muhammet Raşit Ramazan Durak",
+            "takma_ad": "MR Ramazan",
+            "görevler": "Yazar & Editör & Tasarımcı",
+            "profil_yazısı": "2009 yılının Ağustos ayında doğdum. 30 Ağustos Ortaokulunda okuduktan sonra Şevkiye Özel Fen Lisesini kazandım. E Twining, Münazara, Gençbizz Girişimcilik gibi çalışmalarda görev aldım.\nYalan doğrudan kaçar. Karanlık aydınlıktan kaçar. Güneş yalnızdır ama ışık saçar. Doğruların kaderidir yalnızlık. Kargalar sürüyle, Kartal yalnız uçar.",
+            "img": true
+        },
+        "nazlican-gozlek": {
+            "isim": "Nazlıcan Gözlek",
+            "takma_ad": null,
+            "görevler": "Editör",
+            "profil_yazısı": null,
+            "img": false
+        },
+        "neriman-olmez": {
+            "isim": "Neriman Ölmez",
+            "takma_ad": null,
+            "görevler": "Yazar",
+            "profil_yazısı": "Thoughts louder than words.",
+            "img": true
+        },
+        "nizam-inan": {
+            "isim": "Nizam İnan",
+            "takma_ad": "nizo",
+            "görevler": "Sosyal Medya",
+            "profil_yazısı": "Bu aralar sanki tek başıma kaldım gibi oluyor\nUyandığımda bana bakan o yüz yabancı duruyor\nAlıştıkça yaşadıkça\nÖnemsiz gibi geliyor",
+            "img": true
+        },
+        "omer-koc": {
+            "isim": "Ömer Koç",
+            "takma_ad": "Saprofitus",
+            "görevler": "Yazar",
+            "profil_yazısı": "'In the end, it doesn't matter...'\n2009 yılının nisan ayında dünyaya geldim, Burdur'da TOBB Ortaokulu'ndan mezun oldum, Sıfır Atık ve E-Twinning gibi çeşitli projelerde yer aldım, karnabahar ve havuçtan nefret ederim, müzik dinlemeye bayılırım.\n\"Problemleri onları üreten kafalarla çözemeyiz\"\n- Albert Einstein",
+            "img": true
+        },
+        "ozgur-tahsin-atalay": {
+            "isim": "Özgür Tahsin Atalay",
+            "takma_ad": "DeveTahsin3",
+            "görevler": "Yazar",
+            "profil_yazısı": "İsmail Özcan İlkokulunda okudum. Nevişet Kameroğlu Ortaokılunda okudum.Buralıyım.Milli bayramlarda ve şiir okumada yer aldım.",
+            "img": false
+        },
+        "pinar-aydin": {
+            "isim": "Pınar Aydın",
+            "takma_ad": null,
+            "görevler": "Yazar",
+            "profil_yazısı": null,
+            "img": false
+        },
+        "safure-hilal-ozdemir": {
+            "isim": "Safure Hilal Özdemir",
+            "takma_ad": null,
+            "görevler": "Yazar & Editör & Seslendirmen",
+            "profil_yazısı": "\"Bulunduğun anı tekrar yaşayamayacağının bilincinde olursan hayat sana daha anlamlı gelir.\"",
+            "img": false
+        },
+        "selen-ergut": {
+            "isim": "Selen Ergut",
+            "takma_ad": null,
+            "görevler": "Yazar",
+            "profil_yazısı": "\"İstikbal göklerdedir!\"\n-Mustafa Kemal ATATÜRK",
+            "img": false
+        },
+        "sude-naz-er": {
+            "isim": "Sude Naz Er",
+            "takma_ad": "Sarı Kız",
+            "görevler": "Sosyal Medya",
+            "profil_yazısı": "Everything that kills me makes me feel alive.",
+            "img": true
+        },
+        "talha-ubeydullah-aktas": {
+            "isim": "Talha Ubeydullah Aktaş",
+            "takma_ad": null,
+            "görevler": null,
+            "profil_yazısı": null,
+            "img": true
+        },
+        "zehra-gulfem-ucar": {
+            "isim": "Zehra Gülfem Ucar",
+            "takma_ad": "Papyonlu kedi",
+            "görevler": "Yazar & Tasarımcı",
+            "profil_yazısı": "Unlike them we are getting all the spotlight",
+            "img": true
+        },
+        "zeynep-ece-bakir": {
+            "isim": "Zeynep Ece Bakır",
+            "takma_ad": null,
+            "görevler": "Tasarımcı",
+            "profil_yazısı": "I watch how the moon sits in the sky in the dark night\nShining with the light from the sun\nAnd the sun doesn't give light to the moon assuming\nThe moon's gonna owe it one\n— Linkin Park, A Place For My Head",
+            "img": true
+        },
+        "zuhre-gosenay": {
+            "isim": "Zühre Gösenay",
+            "takma_ad": null,
+            "görevler": "Yazar",
+            "profil_yazısı": null,
+            "img": false
+        }
+    }
+}

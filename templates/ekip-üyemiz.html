@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr">
+{% include "partials/head.html" %}
+<body>
+{% include "partials/light-header.html" %}
+
+<main class="ekip-uyeleri-main-class">
+    <div>
+        <div class="profil">
+            <img src="{{ img }}" alt="Profil Resmi">
+            <div>
+                <h2 class="ekibimiz-isim">{{ isim }}</h2>
+                {% if takma_ad %}
+                    <h2 class="ekibimiz-takma-ad">{{ takma_ad }}</h2>
+                {% endif %}
+                <h3 class="ekibimiz-görev">{{ görevler }}</h3>
+            </div>
+        </div>
+        <div>
+            <pre class="profil-yazısı">{{ profil_yazısı }}</pre>
+        </div>
+    </div>
+</main>
+
+{% include "partials/footer.html" %}
+</body>
+</html>

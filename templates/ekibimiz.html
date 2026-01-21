@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+{% include "partials/head.html" %}
+<body>
+
+    {% include "partials/header.html" %}
+
+    <main class="ekibimiz-main-class">
+
+        {% for ekip_listesi in ekibimiz.values() %}
+
+        <div class="ekip-kutu">
+            <h1>{{ ekip_listesi.görev }}</h1>
+            <ul>
+                {% if ekip_listesi.sorumlu %}
+                    <li>
+                        <a href="/ekibimiz/{{ ekip_listesi._sorumlu }}">
+                            <p class="sorumlu">{{ ekip_listesi.sorumlu }}</p>
+                        </a>
+                    </li>
+                {% endif %}
+                {% for slug, yardımcı in ekip_listesi.yardımcı.items() %}
+                <li>
+                    <a href="/ekibimiz/{{ slug }}">
+                        {{ yardımcı.isim }}
+                    </a>
+                </li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        {% endfor %}
+
+    </main>
+
+{% include "partials/footer.html" %}
+</body>
+</html>

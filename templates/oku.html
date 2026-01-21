@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+{% include "partials/head.html" %}
+<body>
+{% include "partials/light-header.html" %}
+
+<main class="oku-main-class">
+    {% for grup in gruplar %}
+        <div class="sayfa-grubu">
+            {% for sayfa in grup %}
+                <div class="{{ 'tek-sayfa' if sayfa.tek_sayfa else 'çift-sayfa' }}">
+                    <span id="{{ sayfa.id }}">
+                        {% for eleman in sayfa.elemanlar %}
+                            {% if eleman.type == "text" %}
+                                <h4>{{ eleman.content }}</h4>
+                            {% elif eleman.type == "audio" %}
+                                {% with seslendirme_no=eleman.seslendirme_no, ses_dosyası=eleman.ses_dosyası %}
+                                    {% include "partials/oku/audio.html" %}
+                                {% endwith %}
+                            {% else %}
+                                {% with resim_dosyası=eleman.resim_dosyası %}
+                                    {% include "partials/oku/img.html" %}
+                                {% endwith %}
+                            {% endif %}
+                        {% endfor %}
+                    </span>
+                </div>
+            {% endfor %}
+        </div>
+    {% endfor %}
+</main>
+
+{% include "partials/footer.html" %}
+</body>
+</html>

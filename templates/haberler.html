@@ -1,0 +1,38 @@
+<!DOCTYPE html> 
+<html lang="tr">
+{% include "partials/head.html" %}
+<body>
+{% include "partials/header.html" %} 
+
+    <main class="haberler-main-class">
+
+        {% for haber in haberler.values() %}
+
+        <div class="haber-kutusu">
+            <h1>
+                {{ haber.title }}
+            </h1>
+            <h2>
+                {{ haber.subtitle }}
+            </h2>
+            <p>
+                {{ haber.content }}
+            </p>
+            <span class="alıntı">
+                <p class="sol">
+                    {{ haber.alıntı }}
+                </p>
+                <p class="sag">
+                    {{ haber.alıntı_sahibi }}
+                </p>
+            </span>
+            <img src="{{ haber.url }}" alt="{{ haber.alt }}">
+        </div>
+
+        {% endfor %}
+
+    </main>
+
+{% include "partials/footer.html" %}
+</body>
+</html>
