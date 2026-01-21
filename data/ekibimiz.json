@@ -15,6 +15,7 @@
                 "ecrin-ertas",
                 "efe-gomceli",
                 "eylul-akinci",
+                "eylul-basdal",
                 "irem-meral",
                 "mert-ozer-ozen",
                 "neriman-olmez",
@@ -33,7 +34,6 @@
             "_yardımcı": [
                 "duygu-sena-bayar",
                 "ebrar-naz-boran",
-                "eylul-basdal",
                 "gulden-oztekin",
                 "melike-sultan-ozdemir",
                 "meryem-nur-oztekin",
@@ -221,7 +221,7 @@
         "eylul-basdal": {
             "isim": "Eylül Başdal",
             "takma_ad": null,
-            "görevler": "Editör",
+            "görevler": "Yazar",
             "profil_yazısı": null,
             "img": false
         },
